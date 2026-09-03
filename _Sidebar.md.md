@@ -18,9 +18,9 @@
 - AI Reporting
 
 ## Workflows
-- Hotfix Workflow
-- Bug Triage Workflow
 - AI Testing Workflow
+- Bug Triage Workflow
+- Hotfix Workflow
 - AI RCA Workflow
 
 ## Checklists
